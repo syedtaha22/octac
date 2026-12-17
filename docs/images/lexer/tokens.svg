@@ -1,0 +1,29 @@
+<svg font-family="system-ui, sans-serif" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 150" role="img" aria-label="tokens" fill="var(--ink,#16202c)" style="display: block; width: 100%; max-width: 660px; margin: 0 auto">
+<style>svg:root { background: #ffffff; }</style>
+<defs><marker id="tip-tokens" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--muted,#5a6677)"/></marker></defs>
+<text x="253.2" y="30" text-anchor="middle" font-size="16" style="font-family: 'IBM Plex Mono', monospace">i32</text>
+<rect x="40" y="90" width="120" height="48" rx="8" fill="var(--tint,#f4f7fb)" stroke="var(--line,#e3e8ef)" stroke-width="1.5"/>
+<text x="100.0" y="110" text-anchor="middle" font-size="13" font-weight="600">SCALAR</text>
+<text x="100.0" y="127" text-anchor="middle" font-size="11" style="fill: var(--muted,#5a6677)">i32</text>
+<text x="310.8" y="30" text-anchor="middle" font-size="16" style="font-family: 'IBM Plex Mono', monospace">count</text>
+<rect x="180" y="90" width="140" height="48" rx="8" fill="var(--tint,#f4f7fb)" stroke="var(--line,#e3e8ef)" stroke-width="1.5"/>
+<text x="250.0" y="110" text-anchor="middle" font-size="13" font-weight="600">IDENTIFIER</text>
+<text x="250.0" y="127" text-anchor="middle" font-size="11" style="fill: var(--muted,#5a6677)">count</text>
+<text x="358.8" y="30" text-anchor="middle" font-size="16" style="font-family: 'IBM Plex Mono', monospace">=</text>
+<rect x="340" y="90" width="120" height="48" rx="8" fill="var(--tint,#f4f7fb)" stroke="var(--line,#e3e8ef)" stroke-width="1.5"/>
+<text x="400.0" y="110" text-anchor="middle" font-size="13" font-weight="600">ASSIGNMENT</text>
+<text x="400.0" y="127" text-anchor="middle" font-size="11" style="fill: var(--muted,#5a6677)">=</text>
+<text x="392.4" y="30" text-anchor="middle" font-size="16" style="font-family: 'IBM Plex Mono', monospace">10</text>
+<rect x="480" y="90" width="70" height="48" rx="8" fill="var(--tint,#f4f7fb)" stroke="var(--line,#e3e8ef)" stroke-width="1.5"/>
+<text x="515.0" y="110" text-anchor="middle" font-size="13" font-weight="600">INT</text>
+<text x="515.0" y="127" text-anchor="middle" font-size="11" style="fill: var(--muted,#5a6677)">10</text>
+<text x="416.4" y="30" text-anchor="middle" font-size="16" style="font-family: 'IBM Plex Mono', monospace">;</text>
+<rect x="564" y="90" width="92" height="48" rx="8" fill="var(--tint,#f4f7fb)" stroke="var(--line,#e3e8ef)" stroke-width="1.5"/>
+<text x="610.0" y="110" text-anchor="middle" font-size="13" font-weight="600">SEMICOLON</text>
+<text x="610.0" y="127" text-anchor="middle" font-size="11" style="fill: var(--muted,#5a6677)">;</text>
+<path d="M253.2 40L100.0 89" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-tokens)"/>
+<path d="M310.8 40L250.0 89" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-tokens)"/>
+<path d="M358.8 40L400.0 89" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-tokens)"/>
+<path d="M392.4 40L515.0 89" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-tokens)"/>
+<path d="M416.4 40L610.0 89" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-tokens)"/>
+</svg>

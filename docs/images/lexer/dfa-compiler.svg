@@ -1,0 +1,14 @@
+<svg font-family="system-ui, sans-serif" xmlns="http://www.w3.org/2000/svg" viewBox="38 -249 501 222" fill="var(--ink,#16202c)" style="max-width: 501px; margin-left: auto; margin-right: auto">
+<style>svg:root { background: #ffffff; }</style>
+<defs><marker id="tip-compiler" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--muted,#5a6677)"/></marker></defs>
+<circle cx="103.5" cy="-207.0" r="34.0" fill="none" stroke="var(--ink,#16202c)" stroke-width="1.5"/>
+<text x="103.5" y="-203.0" text-anchor="middle" font-size="12">START</text>
+<circle cx="345.0" cy="-69.0" r="34.0" fill="none" stroke="var(--ink,#16202c)" stroke-width="1.5"/>
+<text x="345.0" y="-65.0" text-anchor="middle" font-size="12">DEAD</text>
+<text x="391.0" y="-203.0" text-anchor="start" font-size="12" style="font-family: 'IBM Plex Mono', monospace">&lt;COMPILER_EOF,&gt;</text>
+<text x="409.0" y="-65.0" text-anchor="start" font-size="12" style="font-family: 'IBM Plex Mono', monospace">&lt;COMPILER_ERROR,&gt;</text>
+<path d="M46.0 -207.0 L69.5 -207.0" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-compiler)"/>
+<path d="M137.5 -207.0 L389.0 -207.0" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-compiler)"/>
+<text x="247.2" y="-214.0" text-anchor="middle" font-size="12" style="fill: var(--accent,#e44c65)">end of input</text>
+<path d="M379.0 -69.0 L407.0 -69.0" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-compiler)"/>
+</svg>

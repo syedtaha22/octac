@@ -1,0 +1,62 @@
+<svg font-family="system-ui, sans-serif" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 930" role="img" aria-label="scan-loop" fill="var(--ink,#16202c)" style="display: block; width: 100%; max-width: 690px; margin: 0 auto">
+<style>svg:root { background: #ffffff; }</style>
+<defs><marker id="tip-scan-loop" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--muted,#5a6677)"/></marker></defs>
+<rect x="90" y="142" width="590" height="526" rx="10" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.2" stroke-dasharray="4 3"/>
+<rect x="210" y="10" width="200" height="36" rx="18" fill="var(--tint,#f4f7fb)" stroke="var(--ink,#16202c)" stroke-width="1.5"/>
+<rect x="210" y="82" width="200" height="36" rx="8" fill="var(--tint,#f4f7fb)" stroke="var(--line,#e3e8ef)" stroke-width="1.5"/>
+<path d="M310 167L415 200L310 233L205 200z" fill="none" stroke="var(--ink,#16202c)" stroke-width="1.5"/>
+<rect x="480" y="180" width="170" height="40" rx="8" fill="var(--tint,#f4f7fb)" stroke="var(--line,#e3e8ef)" stroke-width="1.5"/>
+<rect x="180" y="268" width="260" height="48" rx="8" fill="var(--tint,#f4f7fb)" stroke="var(--line,#e3e8ef)" stroke-width="1.5"/>
+<path d="M310 355L415 388L310 421L205 388z" fill="none" stroke="var(--ink,#16202c)" stroke-width="1.5"/>
+<rect x="480" y="357" width="170" height="62" rx="8" fill="var(--tint,#f4f7fb)" stroke="var(--line,#e3e8ef)" stroke-width="1.5"/>
+<rect x="180" y="464" width="260" height="36" rx="8" fill="var(--tint,#f4f7fb)" stroke="var(--line,#e3e8ef)" stroke-width="1.5"/>
+<path d="M310 533L415 566L310 599L205 566z" fill="none" stroke="var(--ink,#16202c)" stroke-width="1.5"/>
+<rect x="180" y="631" width="260" height="30" rx="8" fill="var(--tint,#f4f7fb)" stroke="var(--line,#e3e8ef)" stroke-width="1.5"/>
+<rect x="210" y="702" width="200" height="36" rx="8" fill="var(--tint,#f4f7fb)" stroke="var(--line,#e3e8ef)" stroke-width="1.5"/>
+<path d="M310 775L415 808L310 841L205 808z" fill="none" stroke="var(--ink,#16202c)" stroke-width="1.5"/>
+<rect x="210" y="882" width="200" height="36" rx="18" fill="var(--tint,#f4f7fb)" stroke="var(--ink,#16202c)" stroke-width="1.5"/>
+<text x="104" y="164" text-anchor="start" font-size="11" style="fill: var(--muted,#5a6677)">inside next()</text>
+<text x="310" y="32" text-anchor="middle" font-size="12">tokenize() starts</text>
+<text x="310" y="104" text-anchor="middle" font-size="12">call next()</text>
+<text x="310" y="204" text-anchor="middle" font-size="12">end of input?</text>
+<text x="565" y="204" text-anchor="middle" font-size="12">token = COMPILER_EOF</text>
+<text x="310" y="288.5" text-anchor="middle" font-size="12">follow transitions while possible,</text>
+<text x="310" y="303.5" text-anchor="middle" font-size="12">noting the last accepting state</text>
+<text x="310" y="384.5" text-anchor="middle" font-size="12">was any state</text>
+<text x="310" y="399.5" text-anchor="middle" font-size="12">accepting?</text>
+<text x="565" y="377" text-anchor="middle" font-size="12">report the error,</text>
+<text x="565" y="392" text-anchor="middle" font-size="12">take 1+ characters,</text>
+<text x="565" y="407" text-anchor="middle" font-size="12">token = COMPILER_ERROR</text>
+<text x="310" y="486" text-anchor="middle" font-size="12">go back to the last accepting state</text>
+<text x="310" y="562.5" text-anchor="middle" font-size="12">whitespace or</text>
+<text x="310" y="577.5" text-anchor="middle" font-size="12">comment?</text>
+<text x="310" y="650" text-anchor="middle" font-size="12">token = the named lexeme</text>
+<text x="310" y="724" text-anchor="middle" font-size="12">add the token to the list</text>
+<text x="310" y="804.5" text-anchor="middle" font-size="12">is it</text>
+<text x="310" y="819.5" text-anchor="middle" font-size="12">COMPILER_EOF?</text>
+<text x="310" y="904" text-anchor="middle" font-size="12">return the list</text>
+<text x="324" y="254" text-anchor="start" font-size="11" style="fill: var(--accent,#e44c65)">no</text>
+<text x="447" y="194" text-anchor="middle" font-size="11" style="fill: var(--accent,#e44c65)">yes</text>
+<text x="447" y="382" text-anchor="middle" font-size="11" style="fill: var(--accent,#e44c65)">no</text>
+<text x="324" y="446" text-anchor="start" font-size="11" style="fill: var(--accent,#e44c65)">yes</text>
+<text x="324" y="618" text-anchor="start" font-size="11" style="fill: var(--accent,#e44c65)">no</text>
+<text x="138" y="556" text-anchor="start" font-size="11" style="fill: var(--accent,#e44c65)">yes: skip it</text>
+<text x="324" y="864" text-anchor="start" font-size="11" style="fill: var(--accent,#e44c65)">yes</text>
+<text x="48" y="798" text-anchor="start" font-size="11" style="fill: var(--accent,#e44c65)">no</text>
+<path d="M310 46V81" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-scan-loop)"/>
+<path d="M310 118V166" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-scan-loop)"/>
+<path d="M310 233V267" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-scan-loop)"/>
+<path d="M415 200H479" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-scan-loop)"/>
+<path d="M310 316V354" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-scan-loop)"/>
+<path d="M415 388H479" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-scan-loop)"/>
+<path d="M310 421V463" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-scan-loop)"/>
+<path d="M310 500V532" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-scan-loop)"/>
+<path d="M310 599V630" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-scan-loop)"/>
+<path d="M205 566H130V200H204" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-scan-loop)"/>
+<path d="M310 661V701" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-scan-loop)"/>
+<path d="M650 200H664V720H411" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-scan-loop)"/>
+<path d="M650 388H664" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5"/>
+<path d="M310 738V774" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-scan-loop)"/>
+<path d="M310 841V881" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-scan-loop)"/>
+<path d="M205 808H40V100H209" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-scan-loop)"/>
+</svg>
