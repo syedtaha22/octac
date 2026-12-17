@@ -38,11 +38,7 @@ checking of the second.
 This requires the compiler to know the sizes of every vector and matrix, and this leads to the
 most significant decision in the design of the language: all sizes are known at compile time. A
 variable either states its sizes or takes them from its initial value, and a parameter or a return
-type states them. This gives the following design rule:
-
-> The sizes of a vector or a matrix are part of its type, and a program in which the shapes of the
-> operands of an operator do not fit is rejected by the compiler.
-{: .note}
+type states them. 
 
 There are costs to this decision. A function which is written for vectors of three elements does
 not accept vectors of four, and the size of an array cannot depend on a value that is only known
@@ -125,9 +121,7 @@ function main() -> i32 {
 ```
 
 A matrix literal is written as a list of rows. The sizes are omitted from these declarations, and
-the compiler takes them from the literals, so that `A` is a 2 by 2 matrix from this point on. The
-two products in the example give different results in every element, which illustrates why they
-are written with different operators.
+the compiler takes them from the literals, so that `A` is a 2 by 2 matrix from this point on.
 
 ### Matrix-vector products
 
