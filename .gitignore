@@ -73,5 +73,11 @@ Testing/
 .cache/
 
 # Documentation
-docs/
+docs/local/
+docs/_site/
+docs/.jekyll-cache/
+docs/.sass-cache/
+docs/vendor/
+docs/.bundle/
+docs/Gemfile.lock
 TODO-LOCAL.md

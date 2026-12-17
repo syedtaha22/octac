@@ -1,0 +1,21 @@
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    // Set the theme before the page paints, so it does not flash. The system setting is the
+    // default.
+    (function () {
+      var setting = "system";
+      try {
+        setting = localStorage.getItem("theme") || "system";
+      } catch (e) {}
+      var dark = matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.dataset.themeSetting = setting;
+      document.documentElement.dataset.theme =
+        setting === "system" ? (dark ? "dark" : "light") : setting;
+    })();
+  </script>
+  {%- seo -%}
+  <link rel="stylesheet" href="{{ "/assets/main.css" | relative_url }}">
+</head>

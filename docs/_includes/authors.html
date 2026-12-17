@@ -1,0 +1,20 @@
+{% assign months = "Jan.,Feb.,March,April,May,June,July,Aug.,Sept.,Oct.,Nov.,Dec." | split: "," %}
+{% assign month = include.published | date: "%-m" | minus: 1 %}
+<div class="authors">
+  <div>
+    <h3>Authors</h3>
+    <div class="authors-names">
+      {% for author in site.authors %}
+        <p class="author">{% if author.url %}<a href="{{ author.url }}">{{ author.name }}</a>{% else %}{{ author.name }}{% endif %}</p>
+      {% endfor %}
+    </div>
+  </div>
+  <div>
+    <h3>Affiliation</h3>
+    <p>{{ site.affiliation }}</p>
+  </div>
+  <div>
+    <h3>Published</h3>
+    <p>{{ months[month] }} {{ include.published | date: "%-d, %Y" }}</p>
+  </div>
+</div>

@@ -1,0 +1,37 @@
+title: "OctaC"
+author: Syed Taha and Muhammad Usman
+description: OctaC, a statically typed language for numerical and matrix computation, and its compiler.
+theme: minima
+permalink: /:title/
+kramdown:
+  toc_levels: 2..3
+plugins: [jekyll-seo-tag, jekyll-sitemap]
+exclude: [Gemfile, Gemfile.lock, vendor, local]
+# The people listed under each title, and where they are.
+affiliation: IBA Karachi
+authors:
+  - name: Syed Taha
+    url: https://syedtaha22.github.io
+  - name: Muhammad Usman
+# The parts, in reading order. The header and the part lines are built from this list.
+parts:
+  - number: 0
+    title: Introduction
+    short: Introduction
+    url: /
+  - number: 1
+    title: Lexical Analysis
+    short: Lexer
+    url: /lexical-analysis/
+  - number: 2
+    title: Syntax Analysis
+    short: Parser
+    url: /syntax-analysis/
+  - number: 3
+    title: Semantic Analysis
+    short: Semantics
+    url: /semantic-analysis/
+  - number: 4
+    title: Intermediate Representation
+    short: IR
+    url: /intermediate-representation/

@@ -1,0 +1,62 @@
+---
+layout: default
+---
+{% assign previous_number = page.part | minus: 1 %}
+{% assign next_number = page.part | plus: 1 %}
+{% assign previous = site.parts | where: "number", previous_number | first %}
+{% assign next = site.parts | where: "number", next_number | first %}
+<article class="post">
+  <header class="post-header">
+    <h1 class="post-title">{{ page.title }}</h1>
+    {% if page.part == 0 %}
+      <p>
+        <span class="subtitle">{{ page.subtitle }}</span>
+        <span class="subtitle-links">(Part 0: Intro | <a href="{{ next.url | relative_url }}">Part 1: {{ next.short }}</a>)</span>
+      </p>
+    {% else %}
+      <p>
+        Part {{ page.part }} of <a href="{{ '/' | relative_url }}">{{ site.title }}</a>
+        (<a href="{{ previous.url | relative_url }}">Part {{ previous.number }}: {{ previous.short }}</a>{% if next %} |
+        <a href="{{ next.url | relative_url }}">Part {{ next.number }}: {{ next.short }}</a>{% endif %})
+      </p>
+    {% endif %}
+    <p>{{ page.excerpt | strip_html }}</p>
+  </header>
+
+  {% include authors.html published=page.date %}
+
+  <div class="post-content">
+    {% comment %}
+      The arrow character of a reference's back link shows as an emoji on some phones, so each
+      back link draws the arrow as an SVG instead.
+    {% endcomment %}
+    {% capture plain %}role="doc-backlink">&#8617;{% endcapture %}
+    {% capture drawn %}role="doc-backlink" aria-label="Back to the text"><svg class="backlink-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 20v-7a4 4 0 0 0-4-4H4"/><path d="m9 14-5-5 5-5"/></svg>{% endcapture %}
+    {{ content | replace: plain, drawn }}
+  </div>
+</article>
+
+<script>
+  // An SVG loaded as an image cannot read the page's colors. Put each diagram into the page
+  // instead, so that it follows the theme.
+  document.querySelectorAll('.post-content img[src$=".svg"]').forEach(function (img) {
+    fetch(img.src)
+      .then(function (response) {
+        if (!response.ok) throw new Error(response.status);
+        return response.text();
+      })
+      .then(function (source) {
+        var svg = new DOMParser().parseFromString(source, "image/svg+xml").documentElement;
+        if (svg.nodeName !== "svg") return;
+        svg.removeAttribute("width");
+        svg.removeAttribute("height");
+        svg.setAttribute("class", "diagram");
+        svg.setAttribute("role", "img");
+        svg.setAttribute("aria-label", img.alt);
+        img.replaceWith(document.importNode(svg, true));
+      })
+      .catch(function () {});
+  });
+</script>
+
+<script src="{{ '/assets/js/highlight.js' | relative_url }}"></script>

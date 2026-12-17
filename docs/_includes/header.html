@@ -1,0 +1,104 @@
+{% assign previous_number = page.part | minus: 1 %}
+{% assign next_number = page.part | plus: 1 %}
+{% assign previous = site.parts | where: "number", previous_number | first %}
+{% assign next = site.parts | where: "number", next_number | first %}
+{% assign previous_url = previous.url | default: page.url %}
+{% assign next_url = next.url | default: page.url %}
+<header class="top-bar">
+  <div class="top-row">
+    <a class="top-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <nav class="top-links">
+      <a class="wide" href="{{ previous_url | relative_url }}">Previous Part</a>
+      <a class="wide" href="{{ next_url | relative_url }}">Next Part</a>
+      <a class="narrow" href="{{ previous_url | relative_url }}" aria-label="Previous part"><svg viewBox="-78.5 0 512 512" fill="currentColor" aria-hidden="true"><path d="M257 64L291 98 128 262 291 426 257 460 61 262 257 64Z"/></svg></a>
+      <a class="narrow" href="{{ next_url | relative_url }}" aria-label="Next part"><svg viewBox="-78.5 0 512 512" fill="currentColor" aria-hidden="true"><path d="M98 460L64 426 227 262 64 98 98 64 294 262 98 460Z"/></svg></a>
+      <details class="sections">
+        <summary aria-label="Sections"><span class="wide">Sections</span><span class="narrow">&#9776;</span></summary>
+        <ul>
+          {% for item in site.parts %}
+            <li><a href="{{ item.url | relative_url }}"{% if item.number == page.part %} aria-current="page"{% endif %}>Part {{ item.number }}. {{ item.title }}</a></li>
+          {% endfor %}
+        </ul>
+      </details>
+      <button class="theme-toggle" type="button" title="Change theme" aria-label="Change theme">
+        <svg class="icon-system" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M9.173 14.83a4 4 0 1 1 5.657 -5.657"/>
+          <path d="M11.294 12.707l.174 .247a7.5 7.5 0 0 0 8.845 2.492a9 9 0 0 1 -14.671 2.914"/>
+          <path d="M3 12h1"/>
+          <path d="M12 3v1"/>
+          <path d="M5.6 5.6l.7 .7"/>
+          <path d="M3 21l18 -18"/>
+        </svg>
+        <svg class="icon-light" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 19a1 1 0 0 1 .993 .883l.007 .117v1a1 1 0 0 1 -1.993 .117l-.007 -.117v-1a1 1 0 0 1 1 -1z"/>
+          <path d="M18.313 16.91l.094 .083l.7 .7a1 1 0 0 1 -1.32 1.497l-.094 -.083l-.7 -.7a1 1 0 0 1 1.218 -1.567l.102 .07z"/>
+          <path d="M7.007 16.993a1 1 0 0 1 .083 1.32l-.083 .094l-.7 .7a1 1 0 0 1 -1.497 -1.32l.083 -.094l.7 -.7a1 1 0 0 1 1.414 0z"/>
+          <path d="M4 11a1 1 0 0 1 .117 1.993l-.117 .007h-1a1 1 0 0 1 -.117 -1.993l.117 -.007h1z"/>
+          <path d="M21 11a1 1 0 0 1 .117 1.993l-.117 .007h-1a1 1 0 0 1 -.117 -1.993l.117 -.007h1z"/>
+          <path d="M6.213 4.81l.094 .083l.7 .7a1 1 0 0 1 -1.32 1.497l-.094 -.083l-.7 -.7a1 1 0 0 1 1.217 -1.567l.102 .07z"/>
+          <path d="M19.107 4.893a1 1 0 0 1 .083 1.32l-.083 .094l-.7 .7a1 1 0 0 1 -1.497 -1.32l.083 -.094l.7 -.7a1 1 0 0 1 1.414 0z"/>
+          <path d="M12 2a1 1 0 0 1 .993 .883l.007 .117v1a1 1 0 0 1 -1.993 .117l-.007 -.117v-1a1 1 0 0 1 1 -1z"/>
+          <path d="M12 7a5 5 0 1 1 -4.995 5.217l-.005 -.217l.005 -.217a5 5 0 0 1 4.995 -4.783z"/>
+        </svg>
+        <svg class="icon-dark" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 1.992a10 10 0 1 0 9.236 13.838c.341 -.82 -.476 -1.644 -1.298 -1.31a6.5 6.5 0 0 1 -6.864 -10.787l.077 -.08c.551 -.63 .113 -1.653 -.758 -1.653h-.266l-.068 -.006l-.06 -.002z"/>
+        </svg>
+      </button>
+    </nav>
+  </div>
+  <div class="top-progress" aria-hidden="true"></div>
+</header>
+
+  <button class="to-top" type="button" title="Back to top" aria-label="Back to top" hidden>
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M7.41 15.41 12 10.83l4.59 4.58L18 14l-6-6-6 6z"/>
+    </svg>
+  </button>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    var system = window.matchMedia("(prefers-color-scheme: dark)");
+    var after = { system: "light", light: "dark", dark: "system" };
+
+    function apply(setting) {
+      root.dataset.themeSetting = setting;
+      root.dataset.theme = setting === "system" ? (system.matches ? "dark" : "light") : setting;
+    }
+
+    document.querySelector(".theme-toggle").addEventListener("click", function () {
+      var setting = after[root.dataset.themeSetting] || "light";
+      try {
+        localStorage.setItem("theme", setting);
+      } catch (e) {}
+      apply(setting);
+    });
+
+    system.addEventListener("change", function () {
+      if (root.dataset.themeSetting === "system") apply("system");
+    });
+
+    // a click outside the list of sections closes it
+    var sections = document.querySelector(".sections");
+    document.addEventListener("click", function (event) {
+      if (!sections.contains(event.target)) sections.open = false;
+    });
+
+    var toTop = document.querySelector(".to-top");
+    var progress = document.querySelector(".top-progress");
+
+    function onScroll() {
+      toTop.hidden = window.scrollY < 300;
+      var room = root.scrollHeight - root.clientHeight;
+      var done = room > 0 ? Math.min(window.scrollY / room, 1) : 0;
+      progress.style.width = done * 100 + "%";
+    }
+    toTop.addEventListener("click", function () {
+      var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({ top: 0, behavior: still ? "auto" : "smooth" });
+    });
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    onScroll();
+  })();
+</script>
