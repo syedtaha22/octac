@@ -1,0 +1,29 @@
+<svg font-family="system-ui, sans-serif" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 190" role="img" aria-label="pipeline" fill="var(--ink,#16202c)" style="display: block; width: 100%; max-width: 700px; margin: 0 auto">
+<style>svg:root { background: #ffffff; }</style>
+<defs><marker id="tip-pipeline" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--muted,#5a6677)"/></marker></defs>
+<rect x="20" y="70" width="120" height="48" rx="8" fill="var(--tint,#f4f7fb)" stroke="var(--line,#e3e8ef)" stroke-width="1.5"/>
+<text x="80.0" y="90" text-anchor="middle" font-size="13" font-weight="600" xml:space="preserve">Lexer</text>
+<text x="80.0" y="107" text-anchor="middle" font-size="11" style="fill: var(--muted,#5a6677)" xml:space="preserve">Part 1</text>
+<rect x="200" y="70" width="120" height="48" rx="8" fill="var(--tint,#f4f7fb)" stroke="var(--line,#e3e8ef)" stroke-width="1.5"/>
+<text x="260.0" y="90" text-anchor="middle" font-size="13" font-weight="600" xml:space="preserve">Parser</text>
+<text x="260.0" y="107" text-anchor="middle" font-size="11" style="fill: var(--muted,#5a6677)" xml:space="preserve">Part 2</text>
+<rect x="380" y="70" width="120" height="48" rx="8" fill="var(--tint,#f4f7fb)" stroke="var(--line,#e3e8ef)" stroke-width="1.5"/>
+<text x="440.0" y="90" text-anchor="middle" font-size="13" font-weight="600" xml:space="preserve">Checker</text>
+<text x="440.0" y="107" text-anchor="middle" font-size="11" style="fill: var(--muted,#5a6677)" xml:space="preserve">Part 3</text>
+<rect x="560" y="70" width="120" height="48" rx="8" fill="var(--tint,#f4f7fb)" stroke="var(--line,#e3e8ef)" stroke-width="1.5"/>
+<text x="620.0" y="90" text-anchor="middle" font-size="13" font-weight="600" xml:space="preserve">IR writer</text>
+<text x="620.0" y="107" text-anchor="middle" font-size="11" style="fill: var(--muted,#5a6677)" xml:space="preserve">Part 4</text>
+<path d="M140 94H199" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-pipeline)"/>
+<text x="170" y="85" text-anchor="middle" font-size="11" style="fill: var(--accent,#e44c65)" xml:space="preserve">tokens</text>
+<path d="M320 94H379" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-pipeline)"/>
+<text x="350" y="85" text-anchor="middle" font-size="11" style="fill: var(--accent,#e44c65)" xml:space="preserve">actions</text>
+<path d="M500 94H559" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-pipeline)"/>
+<text x="530" y="85" text-anchor="middle" font-size="11" style="fill: var(--accent,#e44c65)" xml:space="preserve">calls</text>
+<text x="80" y="40" text-anchor="middle" font-size="13" style="font-family: 'IBM Plex Mono', monospace" xml:space="preserve">c = a * b;</text>
+<path d="M80 48V69" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-pipeline)"/>
+<text x="260" y="155" text-anchor="middle" font-size="12" style="fill: var(--muted,#5a6677); font-family: 'IBM Plex Mono', monospace" xml:space="preserve">ID = ID * ID ;</text>
+<text x="440" y="155" text-anchor="middle" font-size="12" style="fill: var(--muted,#5a6677)" xml:space="preserve">shapes fit</text>
+<text x="440" y="172" text-anchor="middle" font-size="12" style="fill: var(--muted,#5a6677); font-family: 'IBM Plex Mono', monospace" xml:space="preserve">(2x3)(3x2)</text>
+<text x="620" y="155" text-anchor="middle" font-size="12" style="fill: var(--muted,#5a6677); font-family: 'IBM Plex Mono', monospace" xml:space="preserve">matmul</text>
+<text x="620" y="172" text-anchor="middle" font-size="12" style="fill: var(--muted,#5a6677); font-family: 'IBM Plex Mono', monospace" xml:space="preserve">copy</text>
+</svg>
