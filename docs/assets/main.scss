@@ -265,7 +265,7 @@ table td {
   scroll-margin-top: 4.5rem;
 }
 
-// The top of the index: title, one line about the blog, links and a short accent rule.
+// The top of the index: title, one line about the site, links and a short accent rule.
 .home-header {
   margin-top: 4.5rem;
   margin-bottom: 2.5rem;
@@ -673,4 +673,15 @@ table td {
   margin-top: 3rem;
   padding-top: 1.2rem;
   border-top: 1px solid var(--line);
+}
+
+// Space between the end of a page and its comments.
+.giscus {
+  margin-top: 3rem;
+}
+
+// Wide formulas scroll rather than overflow.
+.post-content .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
 }

@@ -23,9 +23,9 @@ its technical approach.
 ## Motivation
 
 The languages used for numerical work differ in when they check the shapes of matrices. Octave and
-MATLAB allow vectors and matrices to be written and combined directly[^octave][^matlab], but they
+MATLAB allow vectors and matrices to be written and combined directly[^octave]<sup>,</sup>[^matlab], but they
 are dynamically typed, so that a product of two matrices with incompatible shapes is reported only
-when the product is evaluated. C and C++ check types before a program runs[^kr][^cpp], but a matrix
+when the product is evaluated. C and C++ check types before a program runs[^kr]<sup>,</sup>[^cpp], but a matrix
 in these languages is a nested array or a type provided by a library. The type check therefore does
 not usually extend to the shape, and the arithmetic is written as loops. OctaC combines the notation of the first group with the early
 checking of the second.
@@ -81,7 +81,7 @@ main.oc:3:29: error: dimension mismatch in '*' ('matrix<i32, 2, 3>' and 'matrix<
 
 OctaC is not a subset of any one language. Its matrix and vector arithmetic follows Octave and
 MATLAB, and its block structure and statement syntax follow C and C++. The explicit widths in the
-names of the scalar types, such as `i32` and `f64`, are taken from Rust and Zig[^rust][^zig].
+names of the scalar types, such as `i32` and `f64`, are taken from Rust and Zig[^rust]<sup>,</sup>[^zig].
 Iteration with `for ... in` and logical operators written as words are taken from Python[^python].
 
 One of these decisions concerns multiplication. There are two kinds of multiplication on arrays,

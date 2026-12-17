@@ -1,0 +1,11 @@
+/* The comment box in dark: giscus's transparent dark theme with the accent of the site. */
+@import url("https://giscus.app/themes/transparent_dark.css");
+
+main {
+  --color-accent-fg: #e44c65;
+  --color-accent-emphasis: #e44c65;
+  --color-btn-primary-bg: #e44c65;
+  --color-btn-primary-hover-bg: #e76278;
+  --color-btn-primary-selected-bg: #e76278;
+  --color-btn-primary-disabled-bg: #7a3a47;
+}

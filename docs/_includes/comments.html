@@ -1,0 +1,67 @@
+<div class="giscus"></div>
+<script>
+  // The comment box is a separate frame. It takes this site's theme when it loads, and is told of
+  // later changes by message. Each style sheet is handed to the frame as a data address, which
+  // also works when the site is served without https.
+  (function () {
+    var root = document.documentElement;
+    var themes = {};
+
+    function read(name, file) {
+      return fetch(file)
+        .then(function (response) {
+          return response.text();
+        })
+        .then(function (css) {
+          themes[name] = "data:text/css," + encodeURIComponent(css);
+        });
+    }
+
+    function send() {
+      var frame = document.querySelector("iframe.giscus-frame");
+      if (!frame) return;
+      frame.contentWindow.postMessage(
+        { giscus: { setConfig: { theme: themes[root.dataset.theme] } } },
+        "https://giscus.app"
+      );
+    }
+
+    function load() {
+      var script = document.createElement("script");
+      script.src = "https://giscus.app/client.js";
+      script.async = true;
+      script.crossOrigin = "anonymous";
+      var settings = {
+        "data-repo": "syedtaha22/octac",
+        "data-repo-id": "R_kgDOUhudHw",
+        "data-category": "Announcements",
+        "data-category-id": "DIC_kwDOUhudH84DNuk8",
+        "data-mapping": "pathname",
+        "data-strict": "0",
+        "data-reactions-enabled": "1",
+        "data-emit-metadata": "0",
+        "data-input-position": "bottom",
+        "data-theme": themes[root.dataset.theme],
+        "data-lang": "en"
+      };
+      Object.keys(settings).forEach(function (name) {
+        script.setAttribute(name, settings[name]);
+      });
+      document.querySelector(".giscus").appendChild(script);
+    }
+
+    new MutationObserver(send).observe(root, { attributes: true, attributeFilter: ["data-theme"] });
+
+    // The first message from the box means that it is ready.
+    window.addEventListener("message", function ready(event) {
+      if (event.origin !== "https://giscus.app") return;
+      window.removeEventListener("message", ready);
+      send();
+    });
+
+    Promise.all([
+      read("light", "{{ '/assets/giscus.css' | relative_url }}"),
+      read("dark", "{{ '/assets/giscus-dark.css' | relative_url }}")
+    ]).then(load);
+  })();
+</script>

@@ -1,0 +1,18 @@
+/* The comment box: giscus's light theme, recolored to match the site. */
+@import url("https://giscus.app/themes/light.css");
+
+main {
+  --color-canvas-default: #fdfdfd;
+  --color-canvas-overlay: #fdfdfd;
+  --color-canvas-subtle: #f7f7f7;
+  --color-canvas-inset: #f7f7f7;
+  --color-fg-default: #111111;
+  --color-border-default: #e8e8e8;
+  --color-border-muted: #e8e8e8;
+  --color-accent-fg: #e44c65;
+  --color-accent-emphasis: #e44c65;
+  --color-btn-primary-bg: #e44c65;
+  --color-btn-primary-hover-bg: #d23a54;
+  --color-btn-primary-selected-bg: #d23a54;
+  --color-btn-primary-disabled-bg: #f1a5b2;
+}
