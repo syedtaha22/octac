@@ -1,0 +1,24 @@
+<svg font-family="system-ui, sans-serif" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="actions" fill="var(--ink,#16202c)" style="display: block; width: 100%; max-width: 720px; margin: 0 auto">
+<style>svg:root { background: #ffffff; }</style>
+<defs><marker id="tip-actions" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--muted,#5a6677)"/></marker></defs>
+<rect x="90" y="10" width="120" height="34" rx="8" fill="var(--tint,#f4f7fb)" stroke="var(--line,#e3e8ef)" stroke-width="1.5"/>
+<text x="150.0" y="31.5" text-anchor="middle" font-size="13" font-weight="600" xml:space="preserve">Parser</text>
+<path d="M150 44V290" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="340" y="10" width="120" height="34" rx="8" fill="var(--tint,#f4f7fb)" stroke="var(--line,#e3e8ef)" stroke-width="1.5"/>
+<text x="400.0" y="31.5" text-anchor="middle" font-size="13" font-weight="600" xml:space="preserve">Checker</text>
+<path d="M400 44V290" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="580" y="10" width="120" height="34" rx="8" fill="var(--tint,#f4f7fb)" stroke="var(--line,#e3e8ef)" stroke-width="1.5"/>
+<text x="640.0" y="31.5" text-anchor="middle" font-size="13" font-weight="600" xml:space="preserve">IR writer</text>
+<path d="M640 44V290" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="142" y="94" text-anchor="end" font-size="12" style="fill: var(--muted,#5a6677)" xml:space="preserve">reads total</text>
+<path d="M150 90H399" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-actions)"/>
+<text x="275" y="84" text-anchor="middle" font-size="12" style="fill: var(--accent,#e44c65)" xml:space="preserve">look up total</text>
+<text x="142" y="164" text-anchor="end" font-size="12" style="fill: var(--muted,#5a6677)" xml:space="preserve">reads x</text>
+<path d="M150 160H399" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-actions)"/>
+<text x="275" y="154" text-anchor="middle" font-size="12" style="fill: var(--accent,#e44c65)" xml:space="preserve">look up x</text>
+<text x="142" y="234" text-anchor="end" font-size="12" style="fill: var(--muted,#5a6677)" xml:space="preserve">reads ;</text>
+<path d="M150 230H399" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-actions)"/>
+<text x="275" y="224" text-anchor="middle" font-size="12" style="fill: var(--accent,#e44c65)" xml:space="preserve">check total += x</text>
+<path d="M400 260H639" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-actions)"/>
+<text x="520" y="254" text-anchor="middle" font-size="12" style="fill: var(--accent,#e44c65)" xml:space="preserve">load, add, store</text>
+</svg>
