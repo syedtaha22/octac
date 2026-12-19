@@ -1,0 +1,18 @@
+<svg font-family="system-ui, sans-serif" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 115" role="img" aria-label="cascade" fill="var(--ink,#16202c)" style="display: block; width: 100%; max-width: 640px; margin: 0 auto">
+<style>svg:root { background: #ffffff; }</style>
+<defs><marker id="tip-cascade" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--muted,#5a6677)"/></marker></defs>
+<rect x="30" y="20" width="150" height="48" rx="8" fill="var(--tint,#f4f7fb)" stroke="var(--accent,#e44c65)" stroke-width="1.5"/>
+<text x="105.0" y="40" text-anchor="middle" font-size="13" font-weight="600" xml:space="preserve">count</text>
+<text x="105.0" y="57" text-anchor="middle" font-size="11" style="fill: var(--muted,#5a6677)" xml:space="preserve">not declared</text>
+<rect x="250" y="20" width="150" height="48" rx="8" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="325.0" y="40" text-anchor="middle" font-size="13" font-weight="600" xml:space="preserve">count + 1</text>
+<text x="325.0" y="57" text-anchor="middle" font-size="11" style="fill: var(--muted,#5a6677)" xml:space="preserve">error type</text>
+<rect x="470" y="20" width="150" height="48" rx="8" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="545.0" y="40" text-anchor="middle" font-size="13" font-weight="600" xml:space="preserve">i32 total = ...</text>
+<text x="545.0" y="57" text-anchor="middle" font-size="11" style="fill: var(--muted,#5a6677)" xml:space="preserve">total is declared</text>
+<path d="M180 44H249" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-cascade)"/>
+<path d="M400 44H469" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-cascade)"/>
+<text x="105" y="100" text-anchor="middle" font-size="12" style="fill: var(--accent,#e44c65)" xml:space="preserve">one message</text>
+<text x="325" y="100" text-anchor="middle" font-size="12" style="fill: var(--muted,#5a6677)" xml:space="preserve">silent</text>
+<text x="545" y="100" text-anchor="middle" font-size="12" style="fill: var(--muted,#5a6677)" xml:space="preserve">silent</text>
+</svg>

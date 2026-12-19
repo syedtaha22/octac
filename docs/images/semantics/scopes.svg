@@ -1,0 +1,26 @@
+<svg font-family="system-ui, sans-serif" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 260" role="img" aria-label="scopes" fill="var(--ink,#16202c)" style="display: block; width: 100%; max-width: 620px; margin: 0 auto">
+<style>svg:root { background: #ffffff; }</style>
+<defs><marker id="tip-scopes" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--muted,#5a6677)"/></marker></defs>
+<text x="20" y="61" text-anchor="start" font-size="15" style="font-family: 'IBM Plex Mono', monospace" xml:space="preserve">function f(i32 n) {</text>
+<text x="20" y="87" text-anchor="start" font-size="15" style="font-family: 'IBM Plex Mono', monospace" xml:space="preserve">    i32 x = n;</text>
+<text x="20" y="113" text-anchor="start" font-size="15" style="font-family: 'IBM Plex Mono', monospace" xml:space="preserve">    if (x &gt; 0) {</text>
+<text x="20" y="139" text-anchor="start" font-size="15" style="font-family: 'IBM Plex Mono', monospace" xml:space="preserve">        i32 x = 2;</text>
+<text x="20" y="165" text-anchor="start" font-size="15" style="fill: var(--accent,#e44c65); font-family: 'IBM Plex Mono', monospace" xml:space="preserve">        n = x;   // here</text>
+<text x="20" y="191" text-anchor="start" font-size="15" style="font-family: 'IBM Plex Mono', monospace" xml:space="preserve">    }</text>
+<text x="20" y="217" text-anchor="start" font-size="15" style="font-family: 'IBM Plex Mono', monospace" xml:space="preserve">}</text>
+<text x="465" y="46" text-anchor="middle" font-size="11" style="fill: var(--muted,#5a6677)" xml:space="preserve">the scopes at that line</text>
+<rect x="360" y="62" width="210" height="144" rx="8" fill="var(--tint,#f4f7fb)" stroke="var(--line,#e3e8ef)" stroke-width="1.5"/>
+<path d="M360 110H570M360 158H570" fill="none" stroke="var(--line,#e3e8ef)" stroke-width="1.5"/>
+<path d="M360 110V70a8 8 0 0 1 8-8H562a8 8 0 0 1 8 8V110z" fill="none" stroke="var(--accent,#e44c65)" stroke-width="1.5"/>
+<text x="465" y="82" text-anchor="middle" font-size="13" font-weight="600" xml:space="preserve">if block</text>
+<text x="465" y="99" text-anchor="middle" font-size="11" style="fill: var(--muted,#5a6677)" xml:space="preserve">x</text>
+<text x="465" y="130" text-anchor="middle" font-size="13" font-weight="600" xml:space="preserve">function</text>
+<text x="465" y="147" text-anchor="middle" font-size="11" style="fill: var(--muted,#5a6677)" xml:space="preserve">n, x</text>
+<text x="465" y="178" text-anchor="middle" font-size="13" font-weight="600" xml:space="preserve">globals</text>
+<text x="465" y="195" text-anchor="middle" font-size="11" style="fill: var(--muted,#5a6677)" xml:space="preserve">f</text>
+<path d="M246 161H316V86" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5"/>
+<path d="M316 86H359" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-scopes)"/>
+<path d="M316 134H359" fill="none" stroke="var(--muted,#5a6677)" stroke-width="1.5" marker-end="url(#tip-scopes)"/>
+<text x="338" y="78" text-anchor="middle" font-size="13" style="fill: var(--accent,#e44c65); font-family: 'IBM Plex Mono', monospace" xml:space="preserve">x</text>
+<text x="338" y="126" text-anchor="middle" font-size="13" style="fill: var(--accent,#e44c65); font-family: 'IBM Plex Mono', monospace" xml:space="preserve">n</text>
+</svg>
